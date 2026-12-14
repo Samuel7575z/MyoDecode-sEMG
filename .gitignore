@@ -1,0 +1,41 @@
+# Données brutes (Ninapro DB2 : fichiers .mat, .zip, etc.)
+data/*
+!data/.gitkeep
+*.mat
+*.zip
+*.tar.gz
+*.hdf5
+*.h5
+
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+.conda/
+
+# Caches & artefacts Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Poids de modèles volumineux
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.joblib
+*.pkl
+
+# OS & éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
